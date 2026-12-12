@@ -4,6 +4,23 @@
 
 You take the role of Latvia's leader, making decisions that shape the country's economy, demographics, security, society, and international standing. Every choice has trade-offs. Most consequences won't be obvious until it's too late.
 
+## Solution flow
+
+Each quarter is a choice followed by consequences. Some effects wait for a
+later turn, so the next set of decisions reflects more than the last click.
+
+```mermaid
+flowchart TD
+    State["Country at the start of the quarter"] --> Events["Draw eligible events"]
+    Events --> Choice["Player chooses a response"]
+    Choice --> Effects["Apply immediate, delayed and knock-on effects"]
+    Effects --> Result["Show new indicators and headlines"]
+    Result -->|Game continues| State
+    Result -->|End condition met| EndGame["Show the outcome"]
+```
+
+Follow the [turn loop](src/engine/turn.ts) and the [effects and end conditions](src/engine/effects.ts).
+
 ## 🎮 Play
 
 Use Node.js 22 (22.13.0 or later), matching CI and ESLint's minimum version.
