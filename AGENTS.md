@@ -4,6 +4,12 @@ Feedback triage uses `gpt-6-luna` on the existing personal-agents Azure account,
 with reasoning disabled and a 300-token output ceiling. The deterministic game
 engine and application generation are unchanged by this retirement migration.
 
+## Diagram maintenance
+
+Update the [solution flow](README.md#solution-flow) in the same PR when a depicted
+trigger, decision, handoff, store or outcome changes. Check its source links and
+preview the diagram. An internal refactor that changes neither needs no redraw.
+
 ## Project
 
 Political simulation game set in modern Latvia (2025-2035). React + TypeScript + Vite + Tailwind CSS.
